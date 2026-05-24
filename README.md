@@ -39,7 +39,7 @@ experience across the full data workflow — from raw data to business decisions
 | Impact | 60% reduction in manual reporting effort |
 | Skills | Python, Pandas, SQL, Power BI, DAX, ETL, Data Modeling |
 
-📁 [View Repository →] | 📊 Dashboard Screenshots inside README
+📁 [View Repository →] git@github.com:shifa-2903/superstore-powerbi-analysis.git 📊 Dashboard Screenshots inside README
 
 ---
 
