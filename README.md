@@ -20,10 +20,6 @@ experience across the full data workflow — from raw data to business decisions
 
 - 🔍 **As a Data Analyst** — I build ETL pipelines, write complex SQL queries, 
   and create Power BI dashboards that process 50K+ records
-- 📋 **As a Business Analyst** — I gather requirements, define KPIs, conduct 
-  gap analysis, and deliver BRD-style documentation for reporting projects
-- 📊 **As an MIS Analyst** — I design automated reporting systems, track 
-  operational KPIs, and maintain structured data pipelines for management reporting
 
 > I turn raw data into decisions. Every project below has full documentation, 
 > SQL scripts, and a working dashboard.
@@ -47,22 +43,11 @@ experience across the full data workflow — from raw data to business decisions
 
 ---
 
-### 2. 📉 Customer Churn Analysis — Business Case Study
-> **Best project for: Business Analyst · Data Analyst roles**
 
-| What | Detail |
-|------|--------|
-| Dataset | 15,000+ customer records |
-| BA Workflow | Problem → Requirements → KPI Framework → Insights → Recommendations |
-| Output | Executive Power BI dashboard + BRD-style documentation |
-| Impact | 3 actionable business recommendations delivered |
-| Skills | SQL, Python, Power BI, Gap Analysis, KPI Definition, Stakeholder Reporting |
-
-📁 [View Repository →](#) | 📄 BRD Documentation included
 
 ---
 
-### 3. 🏏 IPL Performance Analytics Dashboard
+### 2. 🏏 IPL Performance Analytics Dashboard
 > **Best project for: Data Analyst · Business Analyst · MIS Analyst roles**
 
 | What | Detail |
@@ -76,7 +61,7 @@ experience across the full data workflow — from raw data to business decisions
 
 ---
 
-### 4. 💳 Employee Credit Card Management System
+### 3. 💳 Employee Credit Card Management System
 > **Best project for: MIS Analyst · Business Analyst roles**
 
 | What | Detail |
